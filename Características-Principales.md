@@ -1,7 +1,7 @@
 # Características principales: 
 ## Noticias y anuncios:
  Aplicación UTN proporciona una sección de noticias y anuncios donde los alumnos pueden encontrar información relevante, como fechas de exámenes, cambios en los horarios de clases, plazos de entrega de trabajos, eventos estudiantiles, conferencias y talleres. Los usuarios pueden recibir notificaciones push en sus dispositivos móviles para mantenerse actualizados de manera instantánea. 
-## [Calendario academico](https://github.com/CodeSystem2022/GrupoProgramacionUTN_ProyectoFinal#-2-calendario-acad%C3%A9mico-):
+## Calendario académico:
  La aplicación cuenta con un calendario integrado que muestra el calendario académico de la facultad. Los alumnos pueden ver los días festivos, períodos de vacaciones, fechas importantes y eventos programados. Además, pueden agregar recordatorios personalizados para no olvidar sus propias fechas de exámenes o trabajos. 
 ## Directorio de contactos:
  Aplicación UTN proporciona un directorio de contactos útil para que los alumnos puedan encontrar fácilmente la información de contacto de profesores, coordinadores de curso y otros miembros del personal académico. Esto facilita la comunicación directa con las personas relevantes en caso de tener preguntas o inquietudes.
