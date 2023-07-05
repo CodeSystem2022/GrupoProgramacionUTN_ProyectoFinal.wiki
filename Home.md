@@ -1,7 +1,7 @@
 # Welcome to the GrupoProgramacionUTN_ProyectoFinal wiki!
 
 
-##  Esta wiki proporciona información detallada sobre el desarrollo de código.
+##  Esta wiki proporciona información detallada sobre el desarrollo de 
 
 #### Esta guía proporciona una descripción detallada del proceso de desarrollo de código para el proyecto integrador de la Tecnicatura de Programación de la UTN.
 
